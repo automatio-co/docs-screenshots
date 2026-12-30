@@ -1,0 +1,53 @@
+{
+  "name": "docusaurus-remark-screenshots",
+  "version": "0.1.0",
+  "description": "Write a page's address in Markdown and Docusaurus shows a current picture of that page",
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "remark",
+    "remark-plugin",
+    "documentation",
+    "screenshot",
+    "screenshots",
+    "automatio"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://github.com/automatio-co/docs-screenshots#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/docs-screenshots.git",
+    "directory": "packages/docusaurus"
+  },
+  "bugs": "https://github.com/automatio-co/docs-screenshots/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "shots.js"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepack": "node ../../core/copy.js"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": ">=3"
+  }
+}

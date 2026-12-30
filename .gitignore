@@ -1,0 +1,7 @@
+node_modules
+packages/*/shots.js
+*.tgz
+.docusaurus
+build
+test/docusaurus-site/screenshots
+_site

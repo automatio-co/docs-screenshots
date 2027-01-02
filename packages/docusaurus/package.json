@@ -1,6 +1,6 @@
 {
   "name": "docusaurus-remark-screenshots",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write a page's address in Markdown and Docusaurus shows a current picture of that page",
   "keywords": [
     "docusaurus",
@@ -14,7 +14,7 @@
   ],
   "license": "MIT",
   "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
-  "homepage": "https://github.com/automatio-co/docs-screenshots#readme",
+  "homepage": "https://automatio.ai/docs/integrations/plugins",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/automatio-co/docs-screenshots.git",

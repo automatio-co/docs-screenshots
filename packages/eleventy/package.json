@@ -1,6 +1,6 @@
 {
   "name": "eleventy-plugin-automatio",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Eleventy shortcode for pictures of web pages, taken at build time and served from your own site",
   "keywords": [
     "eleventy",
@@ -12,7 +12,7 @@
   ],
   "license": "MIT",
   "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
-  "homepage": "https://github.com/automatio-co/docs-screenshots#readme",
+  "homepage": "https://automatio.ai/docs/integrations/plugins",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/automatio-co/docs-screenshots.git",

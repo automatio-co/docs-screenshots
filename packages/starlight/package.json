@@ -1,0 +1,54 @@
+{
+  "name": "starlight-page-screenshots",
+  "version": "0.1.0",
+  "description": "Starlight plugin: write a page's address in Markdown and your docs show a current picture of that page",
+  "keywords": [
+    "starlight",
+    "starlight-plugin",
+    "withastro",
+    "astro",
+    "documentation",
+    "screenshot",
+    "screenshots",
+    "automatio"
+  ],
+  "license": "MIT",
+  "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
+  "homepage": "https://github.com/automatio-co/docs-screenshots/tree/main/packages/starlight#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/automatio-co/docs-screenshots.git",
+    "directory": "packages/starlight"
+  },
+  "bugs": "https://github.com/automatio-co/docs-screenshots/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "shots.js"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "prepack": "node ../../core/copy.js"
+  },
+  "dependencies": {
+    "automatio": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@astrojs/starlight": ">=0.42.0",
+    "astro": ">=7.2.10"
+  }
+}

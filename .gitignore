@@ -5,3 +5,6 @@ packages/*/shots.js
 build
 test/docusaurus-site/screenshots
 _site
+dist
+.astro
+test/starlight-site/src/assets

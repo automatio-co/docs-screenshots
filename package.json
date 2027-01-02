@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "workspaces": [
-    "packages/*"
+    "packages/*",
+    "test/starlight-site"
   ],
   "scripts": {
     "copy": "node core/copy.js",
@@ -11,10 +12,10 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy-img": "^6.0.0",
     "@docusaurus/core": "^3.0.0",
     "@docusaurus/preset-classic": "^3.0.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "@11ty/eleventy-img": "^6.0.0"
+    "react-dom": "^19.0.0"
   }
 }

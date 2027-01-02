@@ -2,6 +2,8 @@
 
 Write the address of a page in Markdown, and your [Starlight](https://starlight.astro.build) docs show a picture of that page. When the picture is older than a week, the next build takes a new one.
 
+**[Documentation](https://automatio.ai/docs/integrations/starlight)** · [Source on GitHub](https://github.com/automatio-co/docs-screenshots/tree/main/packages/starlight)
+
 ![A page of a Starlight site that shows a picture of starlight.astro.build](https://raw.githubusercontent.com/automatio-co/docs-screenshots/main/packages/starlight/docs/page.png)
 
 ```md

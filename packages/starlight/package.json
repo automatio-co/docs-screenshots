@@ -1,6 +1,6 @@
 {
   "name": "starlight-page-screenshots",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Starlight plugin: write a page's address in Markdown and your docs show a current picture of that page",
   "keywords": [
     "starlight",
@@ -14,7 +14,7 @@
   ],
   "license": "MIT",
   "author": "Automatio <support@automatio.ai> (https://automatio.ai)",
-  "homepage": "https://github.com/automatio-co/docs-screenshots/tree/main/packages/starlight#readme",
+  "homepage": "https://automatio.ai/docs/integrations/starlight",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/automatio-co/docs-screenshots.git",
